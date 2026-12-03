@@ -1,6 +1,7 @@
 [submodule "opencv"]
 	path = opencv
-	url = https://github.com/opencv/opencv.git
+	url = https://github.com/nextml-code/opencv.git
+	branch = 4.14.0-ffmpeg9.1
 [submodule "opencv_contrib"]
 	path = opencv_contrib
 	url = https://github.com/opencv/opencv_contrib.git
