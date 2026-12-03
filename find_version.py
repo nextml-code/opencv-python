@@ -67,6 +67,10 @@ if __name__ == "__main__":
         version = git_hash
         opencv_version += "+{}".format(version)
 
+    # nextml build: OpenCV 4.14.0 (opencv-python 94) with FFmpeg 9.1, a local
+    # version so it can never be taken for PyPI's 4.14.0.94
+    opencv_version = "4.14.0.94+ffmpeg9.1"
+
     with open("cv2/version.py", "w") as f:
         f.write('opencv_version = "{}"\n'.format(opencv_version))
         f.write("contrib = {}\n".format(contrib))
